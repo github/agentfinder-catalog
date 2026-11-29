@@ -2,8 +2,8 @@
   "identifier": "urn:ai:github.com:inhotel-io:govisit-toolkit:govisit-list-destination-places",
   "displayName": "GoVisit List Destination Places",
   "mediaType": "application/ai-skill",
-  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/main/skills/govisit-list-destination-places/SKILL.md",
-  "description": "Filter the published place cards already present on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
+  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.3/skills/govisit-list-destination-places/SKILL.md",
+  "description": "Browse or filter the place cards shown on a GoVisit destination page. Use it to build a shortlist from the places featured on that page and follow their profile links. Results cover the published page selection.",
   "metadata": {
     "sourceSet": "inhotel-io/govisit-toolkit",
     "repoPath": "skills/govisit-list-destination-places/SKILL.md"

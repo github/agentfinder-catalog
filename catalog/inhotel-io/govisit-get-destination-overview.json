@@ -2,8 +2,8 @@
   "identifier": "urn:ai:github.com:inhotel-io:govisit-toolkit:govisit-get-destination-overview",
   "displayName": "GoVisit Get Destination Overview",
   "mediaType": "application/ai-skill",
-  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/main/skills/govisit-get-destination-overview/SKILL.md",
-  "description": "Read the published overview fields for the selected destination. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
+  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.3/skills/govisit-get-destination-overview/SKILL.md",
+  "description": "Read the published overview of a GoVisit destination. Use it to identify the destination, understand its geographic context, and get an introduction before exploring its places or activities. Returns the overview with its canonical page and freshness.",
   "metadata": {
     "sourceSet": "inhotel-io/govisit-toolkit",
     "repoPath": "skills/govisit-get-destination-overview/SKILL.md"

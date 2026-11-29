@@ -2,8 +2,8 @@
   "identifier": "urn:ai:github.com:inhotel-io:govisit-toolkit:govisit-search-places",
   "displayName": "GoVisit Search Places",
   "mediaType": "application/ai-skill",
-  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/main/skills/govisit-search-places/SKILL.md",
-  "description": "Search GoVisit places by name or traveler intent, optionally constrained by country, destination, or proximity. Use when a traveler needs candidate places and canonical profile URLs.",
+  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.3/skills/govisit-search-places/SKILL.md",
+  "description": "Find GoVisit places by name or by what the traveler wants to do. Use it to identify a specific place or build a shortlist within the requested geography. Returns matching places with profile links, the search scope, and any coverage limits.",
   "metadata": {
     "sourceSet": "inhotel-io/govisit-toolkit",
     "repoPath": "skills/govisit-search-places/SKILL.md"

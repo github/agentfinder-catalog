@@ -2,8 +2,8 @@
   "identifier": "urn:ai:github.com:inhotel-io:govisit-toolkit:govisit-search-destinations",
   "displayName": "GoVisit Search Destinations",
   "mediaType": "application/ai-skill",
-  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/main/skills/govisit-search-destinations/SKILL.md",
-  "description": "Search GoVisit destinations by name or traveler intent and return canonical destination codes and URLs. Use when a traveler needs to identify or explore a country, region, district, city, or highlight.",
+  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.3/skills/govisit-search-destinations/SKILL.md",
+  "description": "Find GoVisit destinations by name or travel intent. Use it to identify the right geographic area before exploring its places, activities, or collections. Returns matching destinations with stable codes, canonical links, and the scope searched.",
   "metadata": {
     "sourceSet": "inhotel-io/govisit-toolkit",
     "repoPath": "skills/govisit-search-destinations/SKILL.md"

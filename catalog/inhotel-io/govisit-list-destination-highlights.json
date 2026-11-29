@@ -2,8 +2,8 @@
   "identifier": "urn:ai:github.com:inhotel-io:govisit-toolkit:govisit-list-destination-highlights",
   "displayName": "GoVisit List Destination Highlights",
   "mediaType": "application/ai-skill",
-  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/main/skills/govisit-list-destination-highlights/SKILL.md",
-  "description": "Read the bounded published highlights shown on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.",
+  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.3/skills/govisit-list-destination-highlights/SKILL.md",
+  "description": "Read the highlights featured on a GoVisit destination page. Use it to get a quick orientation or start a shortlist of notable places to explore. Returns the published highlight cards and links for the selected destination.",
   "metadata": {
     "sourceSet": "inhotel-io/govisit-toolkit",
     "repoPath": "skills/govisit-list-destination-highlights/SKILL.md"
