@@ -1,8 +1,8 @@
 {
   "identifier": "urn:ai:github.com:inhotel-io:govisit-toolkit:govisit-search-documentation",
-  "displayName": "GoVisit Search Documentation",
+  "displayName": "Govisit Search Documentation",
   "mediaType": "application/ai-skill",
-  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.3/skills/govisit-search-documentation/SKILL.md",
+  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.4/skills/govisit-search-documentation/SKILL.md",
   "description": "Find relevant published documentation linked from the current GoVisit documentation index. Use it to locate a guide or reference before reading its content. Returns matching document titles and canonical links from that index.",
   "metadata": {
     "sourceSet": "inhotel-io/govisit-toolkit",

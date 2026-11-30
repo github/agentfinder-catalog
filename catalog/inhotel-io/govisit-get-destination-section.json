@@ -1,8 +1,8 @@
 {
   "identifier": "urn:ai:github.com:inhotel-io:govisit-toolkit:govisit-get-destination-section",
-  "displayName": "GoVisit Get Destination Section",
+  "displayName": "Govisit Get Destination Section",
   "mediaType": "application/ai-skill",
-  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.3/skills/govisit-get-destination-section/SKILL.md",
+  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.4/skills/govisit-get-destination-section/SKILL.md",
   "description": "Read one published section of a GoVisit destination page. Use it to explore the part that matches the traveler's question, such as highlights, collections, activities, or recent updates. Returns the selected section as published on that page.",
   "metadata": {
     "sourceSet": "inhotel-io/govisit-toolkit",

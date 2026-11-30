@@ -1,8 +1,8 @@
 {
   "identifier": "urn:ai:github.com:inhotel-io:govisit-toolkit:govisit-list-destination-activities",
-  "displayName": "GoVisit List Destination Activities",
+  "displayName": "Govisit List Destination Activities",
   "mediaType": "application/ai-skill",
-  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.3/skills/govisit-list-destination-activities/SKILL.md",
+  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.4/skills/govisit-list-destination-activities/SKILL.md",
   "description": "Browse the activities featured on a GoVisit destination page. Use it to discover experiences the destination presents and follow their links for more detail. Results reflect the activities published on the selected page.",
   "metadata": {
     "sourceSet": "inhotel-io/govisit-toolkit",

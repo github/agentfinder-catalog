@@ -1,8 +1,8 @@
 {
   "identifier": "urn:ai:github.com:inhotel-io:govisit-toolkit:govisit-get-page-faq",
-  "displayName": "GoVisit Get Page Faq",
+  "displayName": "Govisit Get Page Faq",
   "mediaType": "application/ai-skill",
-  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.3/skills/govisit-get-page-faq/SKILL.md",
+  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.4/skills/govisit-get-page-faq/SKILL.md",
   "description": "Read the published questions and answers on the current GoVisit blog or documentation page. Use it to find an answer already provided by that page. An optional search narrows the returned entries, which include links back to their source.",
   "metadata": {
     "sourceSet": "inhotel-io/govisit-toolkit",

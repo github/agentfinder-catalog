@@ -1,8 +1,8 @@
 {
   "identifier": "urn:ai:github.com:inhotel-io:govisit-toolkit:govisit-get-documentation-page",
-  "displayName": "GoVisit Get Documentation Page",
+  "displayName": "Govisit Get Documentation Page",
   "mediaType": "application/ai-skill",
-  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.3/skills/govisit-get-documentation-page/SKILL.md",
+  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.4/skills/govisit-get-documentation-page/SKILL.md",
   "description": "Read a specific GoVisit documentation article or one of its sections. Use it to retrieve instructions or reference material after identifying the right page. Returns structured published content, its canonical URL, and any truncation information.",
   "metadata": {
     "sourceSet": "inhotel-io/govisit-toolkit",
