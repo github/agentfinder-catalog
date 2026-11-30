@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:inhotel-io:govisit-toolkit:govisit-get-collection-overview",
+  "displayName": "Govisit Get Collection Overview",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.4/skills/govisit-get-collection-overview/SKILL.md",
+  "description": "Read the published introduction to a GoVisit destination collection. Use it to understand the collection's theme, confirm which destination it belongs to, and decide whether to explore its entries. Returns the title, description, and published count where available.",
+  "metadata": {
+    "sourceSet": "inhotel-io/govisit-toolkit",
+    "repoPath": "skills/govisit-get-collection-overview/SKILL.md"
+  }
+}
