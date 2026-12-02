@@ -1,0 +1,16 @@
+{
+  "identifier": "urn:ai:github.com:akii-technologies-ltd:akii-seo-ai-search-optimizer:internal-linking",
+  "displayName": "Akii Internal Linking Strategist",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/9bf6fa45aacdc1b541355f39e243c9c9ba22394d/skills/internal-linking/SKILL.md",
+  "description": "Audit internal links in a site repository, identify orphan pages and repeated anchor text, and propose links with evidence tags. Reports where database-backed routes limit coverage.",
+  "tags": [
+    "seo",
+    "internal-linking",
+    "site-audit"
+  ],
+  "metadata": {
+    "sourceSet": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+    "repoPath": "skills/internal-linking/SKILL.md"
+  }
+}
