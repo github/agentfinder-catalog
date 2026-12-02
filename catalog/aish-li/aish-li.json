@@ -1,0 +1,18 @@
+{
+  "identifier": "urn:ai:github.com:aish-li:aish.li-integrations:aish-li",
+  "displayName": "AIsh.li Embed Widget & API Integration",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/aish-li/aish.li-integrations/blob/main/skills/aish-li/SKILL.md",
+  "description": "Embed AIsh.li <ai-chat> web components, configure JSON Schema conversational forms, and integrate the OpenResponses streaming REST API (api.aish.li).",
+  "tags": [
+    "ai-agents",
+    "chat-widget",
+    "web-components",
+    "openresponses",
+    "json-schema"
+  ],
+  "metadata": {
+    "sourceSet": "aish.li-integrations",
+    "repoPath": "skills/aish-li/SKILL.md"
+  }
+}
