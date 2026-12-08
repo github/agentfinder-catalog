@@ -1,0 +1,12 @@
+{
+  "identifier": "urn:ai:github.com:mintdotgg:mint-threejs-skills:mint-threejs-skills",
+  "displayName": "Mint Three.js Skills",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/mintdotgg/mint-threejs-skills/blob/3758fba565ab2d3a06c297cf07ec88defef15bdc/skills/mint-threejs-skills/SKILL.md",
+  "description": "Guides an agent through building and testing Three.js apps, games, and asset viewers. Explains when to use Mint MCP for 3D models, PBR materials, and asset packs. Mint generation requires a Mint account and consumes Credits.",
+  "tags": ["threejs", "webgl", "3d", "game-development", "asset-viewers"],
+  "metadata": {
+    "sourceSet": "mintdotgg/mint-threejs-skills",
+    "repoPath": "skills/mint-threejs-skills/SKILL.md"
+  }
+}
