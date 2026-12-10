@@ -1,0 +1,20 @@
+{
+  "identifier": "urn:ai:github.com:jeremy665:theseoagent-mcp:the-seo-agent",
+  "displayName": "The SEO Agent",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/jeremy665/theseoagent-mcp/blob/main/skills/the-seo-agent/SKILL.md",
+  "description": "Connect AI agents to The SEO Agent (theseoagent.ai) over OAuth 2.1 remote MCP (23 split read/write tools, zero delete tools) for live Google Search Console rankings and striking-distance wins, technical SEO and AI search (AEO) audits, real monthly keyword volume, brand-aligned briefs, workspace drafts, and confirmed CMS publishing.",
+  "tags": [
+    "seo",
+    "aeo",
+    "search-console",
+    "keyword-research",
+    "site-audit",
+    "mcp",
+    "content-marketing"
+  ],
+  "metadata": {
+    "sourceSet": "jeremy665/theseoagent-mcp",
+    "repoPath": "skills/the-seo-agent/SKILL.md"
+  }
+}
