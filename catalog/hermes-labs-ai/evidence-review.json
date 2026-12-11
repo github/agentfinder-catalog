@@ -1,0 +1,16 @@
+{
+  "identifier": "urn:ai:github.com:hermes-labs-ai:.github:evidence-review",
+  "displayName": "Hermes Labs Evidence Review",
+  "mediaType": "application/vnd.github.copilot-plugin",
+  "version": "1.0.0",
+  "url": "https://github.com/hermes-labs-ai/.github/blob/ba1e3b940f1d6cf33871b51f3978d925829397f6/plugins/evidence-review/plugin.json",
+  "description": "Read-only MCP tools for inspecting an AI reliability example, checking whether a review brief is ready, and finding the matching Diagnosis or Engineering scope.",
+  "tags": [
+    "github-copilot",
+    "mcp-server"
+  ],
+  "metadata": {
+    "sourceSet": "hermes-labs-ai/.github",
+    "repoPath": "plugins/evidence-review/plugin.json"
+  }
+}
