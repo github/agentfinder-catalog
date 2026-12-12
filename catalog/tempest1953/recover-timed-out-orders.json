@@ -1,0 +1,18 @@
+{
+  "identifier": "urn:ai:github.com:tempest1953:agentlink-skills:recover-timed-out-orders",
+  "displayName": "AgentLink Batch Recovery for timed-out orders",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/tempest1953/agentlink-skills/blob/main/skills/recover-timed-out-orders/SKILL.md",
+  "description": "Classify orders after a batch timeout using supplied destination evidence. Identify completed writes to skip, confirmed unwritten records eligible for retry, and uncertain records to investigate. Returns record IDs and leaves all writes to the caller.",
+  "tags": [
+    "batch-recovery",
+    "order-timeout",
+    "partial-failure",
+    "safe-retry",
+    "duplicate-prevention"
+  ],
+  "metadata": {
+    "sourceSet": "tempest1953/agentlink-skills",
+    "repoPath": "skills/recover-timed-out-orders/SKILL.md"
+  }
+}
