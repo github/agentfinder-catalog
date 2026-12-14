@@ -2,7 +2,7 @@
   "identifier": "urn:ai:github.com:hermes-labs-ai:hermes-blind:hermes-blind",
   "displayName": "Hermes Blind",
   "mediaType": "application/ai-skill",
-  "url": "https://github.com/hermes-labs-ai/hermes-blind/blob/f5225c9d4645e6d51ae90d54667fcaf04646ada6/skills/hermes-blind/SKILL.md",
+  "url": "https://github.com/hermes-labs-ai/hermes-blind/blob/c6367d2a44eedad9ca6e147846e15b5cc82c5afd/skills/hermes-blind/SKILL.md",
   "description": "Extract turn-one goals from Claude Code or Codex session logs into a compact recovery anchor for resuming work without replaying the full transcript.",
   "tags": [
     "agent-skill",
