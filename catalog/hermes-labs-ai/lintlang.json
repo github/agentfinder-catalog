@@ -2,7 +2,7 @@
   "identifier": "urn:ai:github.com:hermes-labs-ai:lintlang:lintlang",
   "displayName": "LintLang",
   "mediaType": "application/ai-skill",
-  "url": "https://github.com/hermes-labs-ai/lintlang/blob/4af1b7ed2c6bbd7baa08db362c3e138909307d71/skills/lintlang/SKILL.md",
+  "url": "https://github.com/hermes-labs-ai/lintlang/blob/4d6cdfb7aeba8b9d48cd86bd9ff9d84b9a61eac9/skills/lintlang/SKILL.md",
   "description": "Lint agent instructions, tool definitions and prompts locally. Use --orchestration to flag directly opposing instructions across files.",
   "tags": [
     "agent-skill",
