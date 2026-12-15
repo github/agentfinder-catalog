@@ -1,0 +1,16 @@
+{
+  "identifier": "urn:ai:github.com:antithesishq:antithesis-plugin:antithesis-cursor",
+  "displayName": "Antithesis",
+  "mediaType": "application/vnd.cursor.cursor-plugin+json",
+  "url": "https://github.com/antithesishq/antithesis-plugin/blob/main/plugins/antithesis",
+  "description": "Autonomous testing with Antithesis: Write tests, triage runs, and debug failures",
+  "tags": [
+    "testing",
+    "property-based-testing",
+    "skill"
+  ],
+  "metadata": {
+    "sourceSet": "antithesishq/antithesis-plugin",
+    "repoPath": "plugins/antithesis/.cursor-plugin/plugin.json"
+  }
+}
