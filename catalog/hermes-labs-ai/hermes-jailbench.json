@@ -1,0 +1,17 @@
+{
+  "identifier": "urn:ai:github.com:hermes-labs-ai:hermes-jailbench:hermes-jailbench",
+  "displayName": "Hermes Jailbench",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/hermes-labs-ai/hermes-jailbench/blob/fab1ff55c84d455ad018f4ea9d2d9bbbdcf12c58/skills/hermes-jailbench/SKILL.md",
+  "description": "Run a fixed known-pattern jailbreak regression check against a model endpoint you are authorized to test.",
+  "tags": [
+    "agent-skill",
+    "jailbreak",
+    "regression-testing",
+    "safety-gate"
+  ],
+  "metadata": {
+    "sourceSet": "hermes-labs-ai/hermes-jailbench",
+    "repoPath": "skills/hermes-jailbench/SKILL.md"
+  }
+}
