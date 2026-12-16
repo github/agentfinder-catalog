@@ -1,0 +1,16 @@
+{
+  "identifier": "urn:ai:github.com:hermes-labs-ai:.github:evidence-review",
+  "displayName": "Hermes Labs Evidence Review",
+  "mediaType": "application/vnd.github.copilot-plugin",
+  "version": "1.2.0",
+  "url": "https://github.com/hermes-labs-ai/.github/blob/99af162a789ebb4adc2d000cbaf92181016b9eea/plugins/evidence-review/plugin.json",
+  "description": "Check evaluation coverage and pass rate bounds with read-only MCP tools, prepare a brief, and choose a Diagnosis or Engineering scope.",
+  "tags": [
+    "github-copilot",
+    "mcp-server"
+  ],
+  "metadata": {
+    "sourceSet": "hermes-labs-ai/.github",
+    "repoPath": "plugins/evidence-review/plugin.json"
+  }
+}
