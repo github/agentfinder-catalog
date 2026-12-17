@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:inhotel-io:govisit-toolkit:govisit-list-destination-categories",
+  "displayName": "Govisit List Destination Categories",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.4/skills/govisit-list-destination-categories/SKILL.md",
+  "description": "List the categories shown on a GoVisit destination page. Use it to see how that destination organizes its places and choose a category to explore next. Returns published labels and codes with parent relationships and counts where available.",
+  "metadata": {
+    "sourceSet": "inhotel-io/govisit-toolkit",
+    "repoPath": "skills/govisit-list-destination-categories/SKILL.md"
+  }
+}

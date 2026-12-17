@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:inhotel-io:govisit-toolkit:govisit-list-related-places",
+  "displayName": "Govisit List Related Places",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/inhotel-io/govisit-toolkit/blob/v0.2.4/skills/govisit-list-related-places/SKILL.md",
+  "description": "Browse or filter the related place cards shown on a GoVisit place profile. Use it to discover published nearby suggestions around the selected place and follow their profile links. Results cover the related places featured on that page.",
+  "metadata": {
+    "sourceSet": "inhotel-io/govisit-toolkit",
+    "repoPath": "skills/govisit-list-related-places/SKILL.md"
+  }
+}
