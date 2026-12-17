@@ -1,0 +1,18 @@
+{
+  "identifier": "urn:ai:github.com:bozemanpass:no-paas:deploy-on-your-own-vm",
+  "displayName": "Deploy on your own VM",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/bozemanpass/no-paas/blob/main/plugins/toolchain/skills/deploy-on-your-own-vm/SKILL.md",
+  "description": "End-to-end journey for taking an application from a developer's machine to a rented VM the user controls, using Docker Compose or single-node Kubernetes: create the VM, configure it, deploy the app.",
+  "tags": [
+    "deployment",
+    "self-hosted",
+    "vm",
+    "docker-compose",
+    "kubernetes"
+  ],
+  "metadata": {
+    "sourceSet": "bozemanpass/no-paas",
+    "repoPath": "plugins/toolchain/skills/deploy-on-your-own-vm/SKILL.md"
+  }
+}

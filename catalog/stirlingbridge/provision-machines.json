@@ -1,0 +1,18 @@
+{
+  "identifier": "urn:ai:github.com:stirlingbridge:machine-provisioning:provision-machines",
+  "displayName": "Provision machines",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/stirlingbridge/machine-provisioning/blob/main/skills/provision-machines/SKILL.md",
+  "description": "Compose cloud-init provisioning scripts that turn a fresh VM into a Docker or podman host, or a single-node k3s Kubernetes cluster with automatic HTTPS.",
+  "tags": [
+    "provisioning",
+    "cloud-init",
+    "docker",
+    "k3s",
+    "kubernetes"
+  ],
+  "metadata": {
+    "sourceSet": "stirlingbridge/machine-provisioning",
+    "repoPath": "skills/provision-machines/SKILL.md"
+  }
+}

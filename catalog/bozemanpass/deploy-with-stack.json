@@ -1,0 +1,17 @@
+{
+  "identifier": "urn:ai:github.com:bozemanpass:stack:deploy-with-stack",
+  "displayName": "Deploy with Stack",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/bozemanpass/stack/blob/main/skills/deploy-with-stack/SKILL.md",
+  "description": "Package a project made of multiple containerized services as a stack, then deploy it to Docker Compose or Kubernetes using the stack CLI.",
+  "tags": [
+    "deployment",
+    "docker",
+    "docker-compose",
+    "kubernetes"
+  ],
+  "metadata": {
+    "sourceSet": "bozemanpass/stack",
+    "repoPath": "skills/deploy-with-stack/SKILL.md"
+  }
+}

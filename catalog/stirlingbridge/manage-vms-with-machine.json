@@ -1,0 +1,18 @@
+{
+  "identifier": "urn:ai:github.com:stirlingbridge:machine:manage-vms-with-machine",
+  "displayName": "Manage VMs with Machine",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/stirlingbridge/machine/blob/main/skills/manage-vms-with-machine/SKILL.md",
+  "description": "Create, list and destroy cloud VMs on DigitalOcean, Vultr or Google Cloud Platform with the machine CLI, including cloud-init setup and automatic DNS records.",
+  "tags": [
+    "vm",
+    "digitalocean",
+    "vultr",
+    "gcp",
+    "cloud-init"
+  ],
+  "metadata": {
+    "sourceSet": "stirlingbridge/machine",
+    "repoPath": "skills/manage-vms-with-machine/SKILL.md"
+  }
+}
