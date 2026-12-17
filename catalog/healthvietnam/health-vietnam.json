@@ -1,0 +1,18 @@
+{
+  "identifier": "urn:ai:github.com:healthvietnam:healthvietnam.com:health-vietnam",
+  "displayName": "Health Vietnam",
+  "mediaType": "application/vnd.anthropic.claude-plugin+json",
+  "url": "https://github.com/healthvietnam/healthvietnam.com/blob/main/.claude-plugin/plugin.json",
+  "description": "Multilingual public-health reference plugin with 5 agent skills (medical Q&A research, lab result interpretation, nutrition & diet planning, maternal & family wellness, and Southeast Asia health navigation) connected to Health Vietnam's zero-auth Remote MCP server.",
+  "tags": [
+    "health",
+    "medical",
+    "nutrition",
+    "skill",
+    "mcp-server"
+  ],
+  "metadata": {
+    "sourceSet": "healthvietnam/healthvietnam.com",
+    "repoPath": ".claude-plugin/plugin.json"
+  }
+}
