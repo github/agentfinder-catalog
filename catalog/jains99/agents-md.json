@@ -1,0 +1,12 @@
+{
+  "identifier": "urn:ai:github.com:jains99:agents-md-pack:agents-md",
+  "displayName": "Agents MD Pack",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/jains99/agents-md-pack/blob/main/skills/agents-md/SKILL.md",
+  "description": "Scores an existing AGENTS.md out of 100 on what a coding agent can act on, then writes or fixes only the lines that fail: real commands, testing steps, never/do-not boundaries and a definition of done.",
+  "tags": ["agents-md", "coding-agents", "lint", "documentation"],
+  "metadata": {
+    "sourceSet": "jains99/agents-md-pack",
+    "repoPath": "skills/agents-md/SKILL.md"
+  }
+}
