@@ -1,0 +1,17 @@
+{
+  "identifier": "urn:ai:github.com:dario933:aeo-inspector-agency-skill:aeo-inspector-compare",
+  "displayName": "AEO Inspector Compare",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/dario933/aeo-inspector-agency-skill/blob/main/skills/aeo-inspector-compare/SKILL.md",
+  "description": "Compare two redacted website audits before and after a redesign or migration. Produce a one-page client brief covering the visitor’s question, initial HTML, crawler access and structured data using only the supplied evidence.",
+  "tags": [
+    "website-migration",
+    "answer-engine-optimization",
+    "seo",
+    "agency-reporting"
+  ],
+  "metadata": {
+    "sourceSet": "dario933/aeo-inspector-agency-skill",
+    "repoPath": "skills/aeo-inspector-compare/SKILL.md"
+  }
+}
