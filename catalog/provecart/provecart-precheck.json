@@ -3,7 +3,7 @@
   "displayName": "ProveCart Precheck — AI purchase safety",
   "mediaType": "application/ai-skill",
   "url": "https://github.com/provecart/provecart/blob/main/skills/provecart-precheck/SKILL.md",
-  "description": "Prevent AI purchasing mistakes before checkout. Compare proposed shopping carts, travel bookings, service reservations, recurring digital charges, and business invoices with the buyer's confirmed instructions. Offers local synthetic preflight and opt-in signed transaction verification by REST or remote MCP, with pause and correction guidance for mismatches.",
+  "description": "Prevent AI purchasing mistakes before checkout by comparing proposed shopping carts, travel bookings, service reservations, recurring digital charges, and business invoices with the buyer's confirmed instructions. ProveCart Precheck offers local synthetic preflight and opt-in signed transaction verification by REST or remote MCP, with pause and correction guidance for mismatches.",
   "tags": [
     "skill",
     "agentic-commerce",
