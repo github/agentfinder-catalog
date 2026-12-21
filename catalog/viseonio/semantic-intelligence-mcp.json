@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:viseonio:viseonio:semantic-intelligence-mcp",
+  "displayName": "VISEON for Web",
+  "mediaType": "application/mcp-server+json",
+  "url": "https://github.com/VISEONIO/VISEONIO/blob/main/README.md",
+  "description": "VISEON is the Semantic Control Plane for AI. This read-only MCP server answers from VISEON's own Schema.org knowledge graph: products, services, people, FAQs and glossary terms, with their relationships and source pages.",
+  "metadata": {
+    "sourceSet": "VISEONIO/VISEONIO",
+    "repoPath": "README.md"
+  }
+}
