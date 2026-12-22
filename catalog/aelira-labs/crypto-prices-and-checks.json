@@ -1,0 +1,16 @@
+{
+  "identifier": "urn:ai:github.com:aelira-labs:asterpay-skills:crypto-prices-and-checks",
+  "displayName": "AsterPay: crypto prices and checks",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/aelira-labs/asterpay-skills/blob/master/skills/crypto-prices-and-checks/SKILL.md",
+  "description": "Get crypto prices, candles and perpetual funding rates, and check a token or a wallet. Paid per call in USDC.",
+  "tags": [
+    "crypto",
+    "market-data",
+    "x402"
+  ],
+  "metadata": {
+    "sourceSet": "aelira-labs/asterpay-skills",
+    "repoPath": "skills/crypto-prices-and-checks/SKILL.md"
+  }
+}

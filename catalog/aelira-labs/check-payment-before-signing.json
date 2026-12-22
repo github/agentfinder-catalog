@@ -1,0 +1,16 @@
+{
+  "identifier": "urn:ai:github.com:aelira-labs:asterpay-skills:check-payment-before-signing",
+  "displayName": "AsterPay: check a payment before signing",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/aelira-labs/asterpay-skills/blob/master/skills/check-payment-before-signing/SKILL.md",
+  "description": "Check a payee, the amount and an x402 or MPP payment request before signing a USDC payment. Returns allow, warn or block with reasons.",
+  "tags": [
+    "payments",
+    "security",
+    "x402"
+  ],
+  "metadata": {
+    "sourceSet": "aelira-labs/asterpay-skills",
+    "repoPath": "skills/check-payment-before-signing/SKILL.md"
+  }
+}
