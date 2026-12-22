@@ -1,0 +1,18 @@
+{
+  "identifier": "urn:ai:github.com:Veer376:browser-sense:browser-sense",
+  "displayName": "browser-sense",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/Veer376/browser-sense/blob/main/skills/browser-sense/SKILL.md",
+  "description": "Drives a real Chrome and waits until a page changes, for example when the person signs in, a build finishes or a message arrives. Also takes screenshots, records video and turns motion into one picture. Made for Claude Code, Codex and Antigravity.",
+  "tags": [
+    "browser",
+    "chrome",
+    "browser-automation",
+    "playwright",
+    "human-in-the-loop"
+  ],
+  "metadata": {
+    "sourceSet": "Veer376/browser-sense",
+    "repoPath": "skills/browser-sense/SKILL.md"
+  }
+}
