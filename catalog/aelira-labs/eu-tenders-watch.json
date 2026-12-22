@@ -1,0 +1,15 @@
+{
+  "identifier": "urn:ai:github.com:aelira-labs:asterpay-skills:eu-tenders-watch",
+  "displayName": "AsterPay: watch EU tenders",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/aelira-labs/asterpay-skills/blob/master/skills/eu-tenders-watch/SKILL.md",
+  "description": "Find EU public tenders on TED by country and CPV code, and check later only for new ones.",
+  "tags": [
+    "public-procurement",
+    "x402"
+  ],
+  "metadata": {
+    "sourceSet": "aelira-labs/asterpay-skills",
+    "repoPath": "skills/eu-tenders-watch/SKILL.md"
+  }
+}

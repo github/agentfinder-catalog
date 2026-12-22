@@ -1,0 +1,16 @@
+{
+  "identifier": "urn:ai:github.com:aelira-labs:asterpay-skills:verify-eu-company",
+  "displayName": "AsterPay: verify an EU company",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/aelira-labs/asterpay-skills/blob/master/skills/verify-eu-company/SKILL.md",
+  "description": "Verify an EU company by VAT number before paying it, from VIES, the Finnish business register and the LEI record.",
+  "tags": [
+    "business-data",
+    "vat",
+    "x402"
+  ],
+  "metadata": {
+    "sourceSet": "aelira-labs/asterpay-skills",
+    "repoPath": "skills/verify-eu-company/SKILL.md"
+  }
+}
