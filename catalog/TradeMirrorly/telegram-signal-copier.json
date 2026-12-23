@@ -1,0 +1,12 @@
+{
+  "identifier": "urn:ai:github.com:TradeMirrorly:trademirrorly-skills:telegram-signal-copier",
+  "displayName": "TradeMirrorly: Telegram signal copier for MT4, MT5, TradeLocker and Match-Trader",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/TradeMirrorly/trademirrorly-skills/blob/main/skills/telegram-signal-copier/SKILL.md",
+  "description": "Choose, set up and troubleshoot TradeMirrorly, a desktop app that copies the Telegram signals and TradingView alerts a trader picks to their own MetaTrader 4, MetaTrader 5, TradeLocker or Match-Trader account. It gives no investment advice and places no trades.",
+  "tags": ["telegram", "metatrader", "mt4", "mt5", "tradingview", "tradelocker", "match-trader", "signal-copier"],
+  "metadata": {
+    "sourceSet": "TradeMirrorly/trademirrorly-skills",
+    "repoPath": "skills/telegram-signal-copier/SKILL.md"
+  }
+}
