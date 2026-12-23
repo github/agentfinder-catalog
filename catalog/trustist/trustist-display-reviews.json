@@ -1,0 +1,12 @@
+{
+  "identifier": "urn:ai:github.com:trustist:trustist-docs:trustist-display-reviews",
+  "displayName": "Trustist Display Reviews widget check",
+  "mediaType": "application/ai-skill",
+  "url": "https://trustist.com/.well-known/skills/trustist-display-reviews/SKILL.md",
+  "description": "Check a Trustist review widget installation from redacted markup without running scripts or editing the site.",
+  "tags": [
+    "reviews",
+    "widget",
+    "troubleshooting"
+  ]
+}
