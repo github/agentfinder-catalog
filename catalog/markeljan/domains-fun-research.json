@@ -1,0 +1,19 @@
+{
+  "identifier": "urn:ai:github.com:markeljan:domains-fun-research:domains-fun-research",
+  "displayName": "domains.fun Research",
+  "mediaType": "application/vnd.github.copilot-plugin",
+  "url": "https://github.com/markeljan/domains-fun-research/blob/main/plugin.json",
+  "description": "Search verified public domain listings with a read-only MCP server. Use the included skill to check resale estimates, comparable sales and possible audiences without signing in.",
+  "tags": [
+    "domains",
+    "domain-search",
+    "marketplace",
+    "skill",
+    "mcp-server",
+    "github-copilot"
+  ],
+  "metadata": {
+    "sourceSet": "markeljan/domains-fun-research",
+    "repoPath": "plugin.json"
+  }
+}

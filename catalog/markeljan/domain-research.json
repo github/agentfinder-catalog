@@ -1,0 +1,17 @@
+{
+  "identifier": "urn:ai:github.com:markeljan:domains-fun-plugins:domain-research",
+  "displayName": "Domain Resale Estimate",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/markeljan/domains-fun-plugins/blob/main/skills/domain-research/SKILL.md",
+  "description": "Estimate the USD resale range of a public domain and explain the comparable sales behind it. Suggest possible uses and buyer audiences without accessing a private portfolio.",
+  "tags": [
+    "domains",
+    "domain-valuation",
+    "comparable-sales",
+    "buyer-research"
+  ],
+  "metadata": {
+    "sourceSet": "markeljan/domains-fun-plugins",
+    "repoPath": "skills/domain-research/SKILL.md"
+  }
+}
