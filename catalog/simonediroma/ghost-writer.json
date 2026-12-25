@@ -1,0 +1,12 @@
+{
+  "identifier": "urn:ai:github.com:simonediroma:claudeghostwriter.com:ghost-writer",
+  "displayName": "Ghost Writer",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/simonediroma/claudeghostwriter.com/blob/main/agent/skills/ghost-writer/SKILL.md",
+  "description": "Write a complete book with an AI agent, in the author's own voice: author onboarding, then a chapter cycle of drafting, hostile critique and integration. For novels, memoirs and nonfiction; finished books can be published in a public gallery. Also available as a public remote MCP server at https://claudeghostwriter.com/mcp.",
+  "tags": ["writing", "book", "memoir", "novel", "ghostwriting", "publishing"],
+  "metadata": {
+    "sourceSet": "simonediroma/claudeghostwriter.com",
+    "repoPath": "agent/skills/ghost-writer/SKILL.md"
+  }
+}
