@@ -1,0 +1,12 @@
+{
+  "identifier": "urn:ai:github.com:marcelofarrmintii:makio-plugin:makio",
+  "displayName": "Makio 3D Printing in Chile",
+  "mediaType": "application/vnd.anthropic.claude-plugin+json",
+  "url": "https://github.com/MarceloFarrMintii/makio-plugin/blob/main",
+  "description": "Quote, design and order 3D prints delivered anywhere in Chile. Measures STL, 3MF, OBJ and STEP files, builds parts from dimensions and returns final prices in CLP.",
+  "tags": ["3d-printing", "manufacturing", "chile", "mcp-server", "skill"],
+  "metadata": {
+    "sourceSet": "MarceloFarrMintii/makio-plugin",
+    "repoPath": ".claude-plugin/plugin.json"
+  }
+}
