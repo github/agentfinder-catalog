@@ -1,0 +1,21 @@
+{
+  "identifier": "urn:ai:github.com:vassiliylakhonin:agenda-intelligence-md:agent-evidence-assurance",
+  "displayName": "Agent Evidence Assurance",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/vassiliylakhonin/agenda-intelligence-md/blob/main/skills/agent-evidence-assurance/SKILL.md",
+  "description": "Read-only review of x402 receipt and result recovery after a lost response, AI agent action-to-outcome and authorization evidence, duplicate effects, broken citations, and LLM benchmark comparability. Includes offline synthetic fixtures and human-review handoffs; does not sign, pay, execute, or verify factual truth.",
+  "tags": [
+    "skill",
+    "x402",
+    "payment-recovery",
+    "agent-evidence",
+    "action-authorization",
+    "effect-acceptance",
+    "llm-evaluation",
+    "citation-review"
+  ],
+  "metadata": {
+    "sourceSet": "vassiliylakhonin/agenda-intelligence-md",
+    "repoPath": "skills/agent-evidence-assurance/SKILL.md"
+  }
+}
