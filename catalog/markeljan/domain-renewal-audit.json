@@ -1,0 +1,17 @@
+{
+  "identifier": "urn:ai:github.com:markeljan:domains-fun-plugins:domain-renewal-audit",
+  "displayName": "Domain Renewal Audit",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/markeljan/domains-fun-plugins/blob/main/skills/domain-renewal-audit/SKILL.md",
+  "description": "Review aggregate renewal counts, missing expiry dates and auto-renew settings. Prioritize upcoming renewals without sharing the names in a portfolio.",
+  "tags": [
+    "domains",
+    "renewals",
+    "portfolio-management",
+    "budgeting"
+  ],
+  "metadata": {
+    "sourceSet": "markeljan/domains-fun-plugins",
+    "repoPath": "skills/domain-renewal-audit/SKILL.md"
+  }
+}

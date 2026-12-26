@@ -1,0 +1,17 @@
+{
+  "identifier": "urn:ai:github.com:markeljan:domains-fun-plugins:domain-offer-check",
+  "displayName": "Domain Offer Comparison",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/markeljan/domains-fun-plugins/blob/main/skills/domain-offer-check/SKILL.md",
+  "description": "Compare two independent offers for a domain after seller commissions, minimum fees and fixed costs. Calculate the gross price needed to match the better net payout in USD.",
+  "tags": [
+    "domains",
+    "offers",
+    "marketplace-fees",
+    "sales"
+  ],
+  "metadata": {
+    "sourceSet": "markeljan/domains-fun-plugins",
+    "repoPath": "skills/domain-offer-check/SKILL.md"
+  }
+}

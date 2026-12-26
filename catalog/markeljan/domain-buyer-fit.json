@@ -1,0 +1,16 @@
+{
+  "identifier": "urn:ai:github.com:markeljan:domains-fun-plugins:domain-buyer-fit",
+  "displayName": "Domain Buyer Fit",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/markeljan/domains-fun-plugins/blob/main/skills/domain-buyer-fit/SKILL.md",
+  "description": "Compare how specific companies could use a domain from public facts you supply. Identify reasons to consider a buyer, verify a detail or skip a pitch without contacting anyone.",
+  "tags": [
+    "domains",
+    "buyer-research",
+    "sales"
+  ],
+  "metadata": {
+    "sourceSet": "markeljan/domains-fun-plugins",
+    "repoPath": "skills/domain-buyer-fit/SKILL.md"
+  }
+}
