@@ -1,0 +1,17 @@
+{
+  "identifier": "urn:ai:github.com:sorindecu:vibeshipped-agent:vibeshipped",
+  "displayName": "Vibe Shipped",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/sorindecu/vibeshipped-agent/blob/main/skills/vibeshipped/SKILL.md",
+  "description": "Find a verified MCP server, agent or skill for any task, with install steps, and get current, sourced facts on AI coding tools, coding-agent harnesses and apps built with them, through the Vibe Shipped MCP server or JSON API.",
+  "tags": [
+    "skill",
+    "mcp",
+    "ai-coding-tools",
+    "directory"
+  ],
+  "metadata": {
+    "sourceSet": "sorindecu/vibeshipped-agent",
+    "repoPath": "skills/vibeshipped/SKILL.md"
+  }
+}
