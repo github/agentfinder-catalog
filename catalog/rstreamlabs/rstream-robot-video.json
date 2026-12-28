@@ -1,0 +1,19 @@
+{
+  "identifier": "urn:ai:github.com:rstreamlabs:rstream-examples:rstream-robot-video",
+  "displayName": "Adaptive WebRTC video for robots",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/rstreamlabs/rstream-examples/blob/main/skills/rstream-robot-video/SKILL.md",
+  "description": "Diagnose adaptive real-time video streaming from a robot over a variable uplink. The rstream example shows how Pion and GStreamer adjust the encoder bitrate using feedback from the browser in a direct session or from the ingest adapter when MediaMTX distributes the stream.",
+  "tags": [
+    "robotics",
+    "teleoperation",
+    "webrtc",
+    "pion",
+    "gstreamer",
+    "mediamtx"
+  ],
+  "metadata": {
+    "sourceSet": "rstreamlabs/rstream-examples",
+    "repoPath": "skills/rstream-robot-video/SKILL.md"
+  }
+}
