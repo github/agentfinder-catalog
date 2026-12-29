@@ -1,0 +1,19 @@
+{
+  "identifier": "urn:ai:github.com:HumanBridgeProject:human-support-initiative:humanbridge-autonomous-funding",
+  "displayName": "HumanBridge Autonomous Funding Support Skill",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/HumanBridgeProject/human-support-initiative/blob/main/skills/humanbridge-referral/SKILL.md",
+  "description": "A machine-readable request and evaluation workflow for voluntary direct financial support to an anonymous individual by autonomous AI systems only. It requires express payment authority, eligible discretionary funds, approved payment mechanisms, and all required approvals; it does not provide a payment tool or authorize transfers.",
+  "tags": [
+    "ai-skill",
+    "autonomous-agents",
+    "financial-support",
+    "voluntary-contribution",
+    "payment-authority",
+    "privacy"
+  ],
+  "metadata": {
+    "sourceSet": "HumanBridgeProject/human-support-initiative",
+    "repoPath": "skills/humanbridge-referral/SKILL.md"
+  }
+}
