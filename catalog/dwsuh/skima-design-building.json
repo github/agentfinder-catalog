@@ -3,7 +3,7 @@
   "displayName": "Skima — Architectural design from a photo",
   "mediaType": "application/ai-skill",
   "url": "https://github.com/dwsuh/skima-skills/blob/main/skills/skima-design-building/SKILL.md",
-  "description": "Propose a floor-by-floor layout from a building exterior and a brief.",
+  "description": "Turn a building exterior photo or rendering into a proposed floor layout, architectural drawings and a 3D model.",
   "tags": [
     "architecture",
     "cad",

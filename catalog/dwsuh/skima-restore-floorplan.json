@@ -1,15 +1,16 @@
 {
   "identifier": "urn:ai:github.com:dwsuh:skima-skills:skima-restore-floorplan",
-  "displayName": "Skima — Floor plan restoration",
+  "displayName": "Skima — Floor plan image to editable CAD and 3D",
   "mediaType": "application/ai-skill",
   "url": "https://github.com/dwsuh/skima-skills/blob/main/skills/skima-restore-floorplan/SKILL.md",
-  "description": "Reconstruct walls, rooms, openings and sanitary fixtures including urinals, toilets, basins, cubicles and shower enclosures, built-in wardrobes, kitchen base cabinets and cooktops from a floor plan image to create editable CAD and a 3D model.",
+  "description": "Convert a floor plan image or scan into an editable CAD drawing (DXF) and a 3D model.",
   "tags": [
     "architecture",
     "cad",
     "floor-plan",
     "floorplan",
     "image-to-cad",
+    "image-to-dxf",
     "interior",
     "3d-model",
     "jpg",
