@@ -1,0 +1,23 @@
+{
+  "identifier": "urn:ai:github.com:dwsuh:skima-skills:skima-design-building",
+  "displayName": "Skima — Architectural design from a photo",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/dwsuh/skima-skills/blob/main/skills/skima-design-building/SKILL.md",
+  "description": "Propose a floor-by-floor layout from a building exterior and a brief.",
+  "tags": [
+    "architecture",
+    "cad",
+    "building-design",
+    "exterior-photo",
+    "floor-plan",
+    "space-planning",
+    "jpg",
+    "jpeg",
+    "png",
+    "webp"
+  ],
+  "metadata": {
+    "sourceSet": "dwsuh/skima-skills",
+    "repoPath": "skills/skima-design-building/SKILL.md"
+  }
+}
