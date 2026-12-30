@@ -1,0 +1,18 @@
+{
+  "identifier": "urn:ai:github.com:AtillaAksoy:Atilla-Lab-Brain-OS:brain-os",
+  "displayName": "Brain OS Project Memory",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/AtillaAksoy/Atilla-Lab-Brain-OS/blob/main/skills/brain-os/SKILL.md",
+  "description": "Search saved decisions and project notes, register reusable files and retrieve archived work across coding sessions. Requires the Brain OS Python CLI from the linked repository.",
+  "tags": [
+    "agent-memory",
+    "project-context",
+    "local-first",
+    "markdown",
+    "python"
+  ],
+  "metadata": {
+    "sourceSet": "AtillaAksoy/Atilla-Lab-Brain-OS",
+    "repoPath": "skills/brain-os/SKILL.md"
+  }
+}
