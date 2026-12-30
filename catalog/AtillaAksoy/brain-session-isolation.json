@@ -1,0 +1,18 @@
+{
+  "identifier": "urn:ai:github.com:AtillaAksoy:Atilla-Lab-Brain-OS:brain-session-isolation",
+  "displayName": "Brain OS Session Workspaces",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/AtillaAksoy/Atilla-Lab-Brain-OS/blob/main/skills/brain-session-isolation/SKILL.md",
+  "description": "Keep drafts and deliverables in separate session directories, archive finished files and verify them before cleanup. Requires the Brain OS Python CLI from the linked repository.",
+  "tags": [
+    "workspaces",
+    "session-management",
+    "file-integrity",
+    "archiving",
+    "python"
+  ],
+  "metadata": {
+    "sourceSet": "AtillaAksoy/Atilla-Lab-Brain-OS",
+    "repoPath": "skills/brain-session-isolation/SKILL.md"
+  }
+}

@@ -5,6 +5,63 @@
   },
   "entries": [
     {
+      "identifier": "urn:air:github.com:AtillaAksoy:Atilla-Lab-Brain-OS:brain-os",
+      "displayName": "Brain OS Project Memory",
+      "mediaType": "application/ai-skill",
+      "url": "https://github.com/AtillaAksoy/Atilla-Lab-Brain-OS/blob/main/skills/brain-os/SKILL.md",
+      "description": "Search saved decisions and project notes, register reusable files and retrieve archived work across coding sessions. Requires the Brain OS Python CLI from the linked repository.",
+      "tags": [
+        "agent-memory",
+        "project-context",
+        "local-first",
+        "markdown",
+        "python"
+      ],
+      "metadata": {
+        "sourceSet": "AtillaAksoy/Atilla-Lab-Brain-OS",
+        "repoPath": "skills/brain-os/SKILL.md"
+      },
+      "type": "application/ai-skill"
+    },
+    {
+      "identifier": "urn:air:github.com:AtillaAksoy:Atilla-Lab-Brain-OS:brain-project-architect",
+      "displayName": "Brain OS Project Setup",
+      "mediaType": "application/ai-skill",
+      "url": "https://github.com/AtillaAksoy/Atilla-Lab-Brain-OS/blob/main/skills/brain-project-architect/SKILL.md",
+      "description": "Create or resume a project with a brief, working instructions and a decision log. Requires the Brain OS Python CLI from the linked repository.",
+      "tags": [
+        "project-setup",
+        "project-planning",
+        "decision-log",
+        "context-engineering",
+        "python"
+      ],
+      "metadata": {
+        "sourceSet": "AtillaAksoy/Atilla-Lab-Brain-OS",
+        "repoPath": "skills/brain-project-architect/SKILL.md"
+      },
+      "type": "application/ai-skill"
+    },
+    {
+      "identifier": "urn:air:github.com:AtillaAksoy:Atilla-Lab-Brain-OS:brain-session-isolation",
+      "displayName": "Brain OS Session Workspaces",
+      "mediaType": "application/ai-skill",
+      "url": "https://github.com/AtillaAksoy/Atilla-Lab-Brain-OS/blob/main/skills/brain-session-isolation/SKILL.md",
+      "description": "Keep drafts and deliverables in separate session directories, archive finished files and verify them before cleanup. Requires the Brain OS Python CLI from the linked repository.",
+      "tags": [
+        "workspaces",
+        "session-management",
+        "file-integrity",
+        "archiving",
+        "python"
+      ],
+      "metadata": {
+        "sourceSet": "AtillaAksoy/Atilla-Lab-Brain-OS",
+        "repoPath": "skills/brain-session-isolation/SKILL.md"
+      },
+      "type": "application/ai-skill"
+    },
+    {
       "identifier": "urn:air:github.com:addyosmani:agent-skills:agent-skills",
       "displayName": "Addy Osmani Agent Skills",
       "mediaType": "application/vnd.anthropic.claude-plugin+json",

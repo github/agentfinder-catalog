@@ -1,0 +1,18 @@
+{
+  "identifier": "urn:ai:github.com:AtillaAksoy:Atilla-Lab-Brain-OS:brain-project-architect",
+  "displayName": "Brain OS Project Setup",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/AtillaAksoy/Atilla-Lab-Brain-OS/blob/main/skills/brain-project-architect/SKILL.md",
+  "description": "Create or resume a project with a brief, working instructions and a decision log. Requires the Brain OS Python CLI from the linked repository.",
+  "tags": [
+    "project-setup",
+    "project-planning",
+    "decision-log",
+    "context-engineering",
+    "python"
+  ],
+  "metadata": {
+    "sourceSet": "AtillaAksoy/Atilla-Lab-Brain-OS",
+    "repoPath": "skills/brain-project-architect/SKILL.md"
+  }
+}
