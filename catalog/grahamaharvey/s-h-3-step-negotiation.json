@@ -1,0 +1,17 @@
+{
+  "identifier": "urn:ai:github.com:GrahamAHarvey:s-h-3-step-negotiation:s-h-3-step-negotiation",
+  "displayName": "S-H 3-Step Negotiation",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/GrahamAHarvey/s-h-3-step-negotiation/blob/main/skills/s-h-3-step-negotiation/SKILL.md",
+  "description": "A short method designed to help improve a negotiation, financial or not: look for value the terms may miss, weigh everyone affected, and open with a declaration.",
+  "tags": [
+    "negotiation",
+    "agreements",
+    "collaboration",
+    "decision-making"
+  ],
+  "metadata": {
+    "sourceSet": "GrahamAHarvey/s-h-3-step-negotiation",
+    "repoPath": "skills/s-h-3-step-negotiation/SKILL.md"
+  }
+}
