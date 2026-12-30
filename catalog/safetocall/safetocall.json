@@ -1,0 +1,19 @@
+{
+  "identifier": "urn:ai:github.com:safetocall:skills:safetocall",
+  "displayName": "SafeToCall pre-transaction check",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/safetocall/skills/blob/main/skills/safetocall/SKILL.md",
+  "description": "Pre-transaction security check for AI agents with a crypto wallet: before an EVM swap, approval or deposit, reads whether the contract was upgraded recently, whether a timelock change is queued and who can change it; for tokens also honeypot and rug pull signals. Not an audit.",
+  "tags": [
+    "smart-contract-security",
+    "honeypot",
+    "rug-pull",
+    "timelock",
+    "agent-security",
+    "evm"
+  ],
+  "metadata": {
+    "sourceSet": "safetocall/skills",
+    "repoPath": "skills/safetocall/SKILL.md"
+  }
+}
