@@ -1,0 +1,16 @@
+{
+  "identifier": "urn:ai:github.com:thejobsapi:skills:job-board-builder",
+  "displayName": "Job Board Builder",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/thejobsapi/skills/blob/main/skills/job-board-builder/SKILL.md",
+  "description": "Build a job board that keeps postings in sync across pages, preserves multiple worksites and handles expired jobs.",
+  "tags": [
+    "job-board",
+    "pagination",
+    "data-sync"
+  ],
+  "metadata": {
+    "sourceSet": "thejobsapi/skills",
+    "repoPath": "skills/job-board-builder/SKILL.md"
+  }
+}
