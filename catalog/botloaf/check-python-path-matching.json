@@ -1,0 +1,12 @@
+{
+  "identifier": "urn:ai:github.com:botloaf:botloaf-mcp:check-python-path-matching",
+  "displayName": "Check Python path matching with BotLoaf",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/BotLoaf/botloaf-mcp/blob/main/skills/check-python-path-matching/SKILL.md",
+  "description": "Diagnose why Python pathlib glob patterns match unexpected subdirectories or miss files. Compare match and full_match offline on synthetic POSIX and Windows paths across Python versions.",
+  "tags": ["python", "pathlib", "glob", "file-paths", "debugging"],
+  "metadata": {
+    "sourceSet": "BotLoaf/botloaf-mcp",
+    "repoPath": "skills/check-python-path-matching/SKILL.md"
+  }
+}
