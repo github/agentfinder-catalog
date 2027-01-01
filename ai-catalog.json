@@ -1115,6 +1115,25 @@
       "type": "application/ai-skill"
     },
     {
+      "identifier": "urn:air:github.com:botloaf:botloaf-mcp:check-spreadsheet-ids",
+      "displayName": "Check spreadsheet IDs with BotLoaf",
+      "mediaType": "application/ai-skill",
+      "url": "https://github.com/BotLoaf/botloaf-mcp/blob/main/skills/check-spreadsheet-ids/SKILL.md",
+      "description": "Diagnose leading zeros, literal NA values and long IDs that change during CSV and Excel conversion. Run a four-field test locally and compare the first changed value with a public BotLoaf example.",
+      "tags": [
+        "csv",
+        "excel",
+        "xlsx",
+        "pandas",
+        "data-quality"
+      ],
+      "metadata": {
+        "sourceSet": "BotLoaf/botloaf-mcp",
+        "repoPath": "skills/check-spreadsheet-ids/SKILL.md"
+      },
+      "type": "application/ai-skill"
+    },
+    {
       "identifier": "urn:air:github.com:brave:brave-search-skills:answers",
       "displayName": "Answers",
       "mediaType": "application/ai-skill",
