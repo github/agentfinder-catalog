@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:CompatifyIO:compatify-plugin:compatify",
+  "displayName": "Compatify",
+  "mediaType": "application/vnd.anthropic.claude-plugin+json",
+  "url": "https://github.com/CompatifyIO/compatify-plugin/blob/main/.claude-plugin/plugin.json",
+  "description": "Checks whether an accessory, part or refill works with a device or appliance: chargers, cases, ink, filters, coffee pods, mounts and more. If it can't confirm a match, it says so.",
+  "metadata": {
+    "sourceSet": "CompatifyIO/compatify-plugin",
+    "repoPath": ".claude-plugin/plugin.json"
+  }
+}
