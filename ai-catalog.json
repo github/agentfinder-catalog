@@ -1115,6 +1115,63 @@
       "type": "application/ai-skill"
     },
     {
+      "identifier": "urn:air:github.com:botloaf:botloaf-mcp:check-python-path-matching",
+      "displayName": "Check Python path matching with BotLoaf",
+      "mediaType": "application/ai-skill",
+      "url": "https://github.com/BotLoaf/botloaf-mcp/blob/main/skills/check-python-path-matching/SKILL.md",
+      "description": "Diagnose why Python pathlib glob patterns match unexpected subdirectories or miss files. Compare match and full_match offline on synthetic POSIX and Windows paths across Python versions.",
+      "tags": [
+        "python",
+        "pathlib",
+        "glob",
+        "file-paths",
+        "debugging"
+      ],
+      "metadata": {
+        "sourceSet": "BotLoaf/botloaf-mcp",
+        "repoPath": "skills/check-python-path-matching/SKILL.md"
+      },
+      "type": "application/ai-skill"
+    },
+    {
+      "identifier": "urn:air:github.com:botloaf:botloaf-mcp:check-spreadsheet-ids",
+      "displayName": "Check spreadsheet IDs with BotLoaf",
+      "mediaType": "application/ai-skill",
+      "url": "https://github.com/BotLoaf/botloaf-mcp/blob/main/skills/check-spreadsheet-ids/SKILL.md",
+      "description": "Diagnose leading zeros, literal NA values and long IDs that change during CSV and Excel conversion. Run a four-field test locally and compare the first changed value with a public BotLoaf example.",
+      "tags": [
+        "csv",
+        "excel",
+        "xlsx",
+        "pandas",
+        "data-quality"
+      ],
+      "metadata": {
+        "sourceSet": "BotLoaf/botloaf-mcp",
+        "repoPath": "skills/check-spreadsheet-ids/SKILL.md"
+      },
+      "type": "application/ai-skill"
+    },
+    {
+      "identifier": "urn:air:github.com:botloaf:botloaf-mcp:check-timeout-retries",
+      "displayName": "Check timeout retries with BotLoaf",
+      "mediaType": "application/ai-skill",
+      "url": "https://github.com/BotLoaf/botloaf-mcp/blob/main/skills/check-timeout-retries/SKILL.md",
+      "description": "Diagnose duplicate orders and jobs after HTTP POST timeouts. Compare blind retries, status checks and server-enforced idempotency in an offline simulation of lost responses, stale reads and late writes.",
+      "tags": [
+        "http",
+        "timeouts",
+        "retries",
+        "idempotency",
+        "debugging"
+      ],
+      "metadata": {
+        "sourceSet": "BotLoaf/botloaf-mcp",
+        "repoPath": "skills/check-timeout-retries/SKILL.md"
+      },
+      "type": "application/ai-skill"
+    },
+    {
       "identifier": "urn:air:github.com:brave:brave-search-skills:answers",
       "displayName": "Answers",
       "mediaType": "application/ai-skill",
