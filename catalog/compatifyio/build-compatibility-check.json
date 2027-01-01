@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:CompatifyIO:compatify-plugin:build-compatibility-check",
+  "displayName": "Build a compatibility check",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/CompatifyIO/compatify-plugin/blob/main/skills/build-compatibility-check/SKILL.md",
+  "description": "Adds a product compatibility check to an app, store or chatbot with the Compatify API. Use when building anything that sells, lists or recommends accessories, parts or refills.",
+  "metadata": {
+    "sourceSet": "CompatifyIO/compatify-plugin",
+    "repoPath": "skills/build-compatibility-check/SKILL.md"
+  }
+}
