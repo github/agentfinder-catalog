@@ -5,11 +5,11 @@
   },
   "entries": [
     {
-      "identifier": "urn:air:github.com:Wallet-Wall:walletwallrus-copilot:walletwall",
+      "identifier": "urn:air:github.com:Wallet-Wall:walletwall-copilot:walletwall",
       "displayName": "WalletWall",
       "mediaType": "application/vnd.github.copilot-plugin",
-      "url": "https://github.com/Wallet-Wall/walletwallrus-copilot/blob/main/plugin/plugin.json",
-      "description": "Read-only stablecoin evidence analysis for source authority, freshness, finality, conflicts, provenance, deployment identity, and vault technical readiness in GitHub Copilot.",
+      "url": "https://github.com/Wallet-Wall/walletwall-copilot/blob/main/plugin/plugin.json",
+      "description": "Check stablecoin identity, balances and vault readiness against supplied evidence. Explore sources, freshness and conflicts locally in Copilot.",
       "tags": [
         "github-copilot",
         "stablecoin",
@@ -27,7 +27,7 @@
         "canvas"
       ],
       "metadata": {
-        "sourceSet": "Wallet-Wall/walletwallrus-copilot",
+        "sourceSet": "Wallet-Wall/walletwall-copilot",
         "repoPath": "plugin/plugin.json"
       },
       "type": "application/vnd.github.copilot-plugin"
