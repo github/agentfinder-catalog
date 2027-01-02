@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:miyako:skills:4d-development",
+  "displayName": "4D Development",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/miyako/skills/blob/main/4d-skills/skills/4d-development/SKILL.md",
+  "description": "Entry point for 4D project development, validation, and maintenance; directs agents to the most specific skill in the 4D Development Agent Skills collection and links to its distribution guidance.",
+  "metadata": {
+    "sourceSet": "miyako/skills",
+    "repoPath": "4d-skills/skills/4d-development/SKILL.md"
+  }
+}
