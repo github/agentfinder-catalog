@@ -5,6 +5,34 @@
   },
   "entries": [
     {
+      "identifier": "urn:air:github.com:Wallet-Wall:walletwall-copilot:walletwall",
+      "displayName": "WalletWall",
+      "mediaType": "application/vnd.github.copilot-plugin",
+      "url": "https://github.com/Wallet-Wall/walletwall-copilot/blob/main/plugin/plugin.json",
+      "description": "Check stablecoin identity, balances and vault readiness against supplied evidence. Explore sources, freshness and conflicts locally in Copilot.",
+      "tags": [
+        "github-copilot",
+        "stablecoin",
+        "wallet",
+        "vault-readiness",
+        "technical-readiness",
+        "provenance",
+        "source-authority",
+        "freshness",
+        "finality",
+        "conflicts",
+        "stablecoin-identity",
+        "mcp-server",
+        "skill",
+        "canvas"
+      ],
+      "metadata": {
+        "sourceSet": "Wallet-Wall/walletwall-copilot",
+        "repoPath": "plugin/plugin.json"
+      },
+      "type": "application/vnd.github.copilot-plugin"
+    },
+    {
       "identifier": "urn:air:github.com:addyosmani:agent-skills:agent-skills",
       "displayName": "Addy Osmani Agent Skills",
       "mediaType": "application/vnd.anthropic.claude-plugin+json",
