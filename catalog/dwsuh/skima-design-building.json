@@ -1,0 +1,27 @@
+{
+  "identifier": "urn:ai:github.com:dwsuh:skima-skills:skima-design-building",
+  "displayName": "Skima — Building design from an exterior photo or rendering",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/dwsuh/skima-skills/blob/main/skills/skima-design-building/SKILL.md",
+  "description": "Design a building from an exterior photo or AI rendering, review the proposed layout and generate a 3D model, floor plans, elevations and sections after approval.",
+  "tags": [
+    "architecture",
+    "cad",
+    "building-design",
+    "exterior-photo",
+    "architectural-rendering",
+    "image-to-3d",
+    "floor-plan",
+    "space-planning",
+    "elevation",
+    "section",
+    "jpg",
+    "jpeg",
+    "png",
+    "webp"
+  ],
+  "metadata": {
+    "sourceSet": "dwsuh/skima-skills",
+    "repoPath": "skills/skima-design-building/SKILL.md"
+  }
+}

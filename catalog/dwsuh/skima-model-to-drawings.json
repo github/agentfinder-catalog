@@ -1,0 +1,28 @@
+{
+  "identifier": "urn:ai:github.com:dwsuh:skima-skills:skima-model-to-drawings",
+  "displayName": "Skima — Architectural drawings from a 3D building model (GLB, Blender and SketchUp)",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/dwsuh/skima-skills/blob/main/skills/skima-model-to-drawings/SKILL.md",
+  "description": "Turn AI-generated or uploaded GLB, Blender or SketchUp building models into floor plans, elevations and sections for DXF and PDF export.",
+  "tags": [
+    "architecture",
+    "cad",
+    "3d-model",
+    "ai-generated-3d",
+    "floor-plan",
+    "elevation",
+    "section",
+    "model-to-drawings",
+    "dxf",
+    "pdf",
+    "glb",
+    "blend",
+    "skp",
+    "blender",
+    "sketchup"
+  ],
+  "metadata": {
+    "sourceSet": "dwsuh/skima-skills",
+    "repoPath": "skills/skima-model-to-drawings/SKILL.md"
+  }
+}
